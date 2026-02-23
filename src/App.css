@@ -1,0 +1,31 @@
+main {
+  flex: 1;
+}
+
+.section-box {
+  background-color: #fefefa;
+  color: #111;
+  padding: 30px;
+  margin: 20px auto;
+  border-radius: 15px;
+  max-width: 1800px;
+}
+
+h2 {
+  color: #402a2c;
+}
+
+.header-3 {
+  color: #703d57;
+}
+
+.image-edit {
+  width: 250px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 12px;
+  margin-right: 12px;
+  margin-top: 10px;
+}
+
+
